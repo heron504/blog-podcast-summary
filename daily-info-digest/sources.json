@@ -1,0 +1,16 @@
+{
+  "substack": [
+    {"name": "Dwarkesh Patel", "feed": "https://www.dwarkesh.com/feed"},
+    {"name": "SemiAnalysis", "feed": "https://newsletter.semianalysis.com/feed"},
+    {"name": "Big Technology", "feed": "https://www.bigtechnology.com/feed"},
+    {"name": "Vik's Newsletter", "feed": "https://www.viksnewsletter.com/feed"}
+  ],
+  "youtube": [
+    {"name": "All-In Podcast", "url": "https://www.youtube.com/@allin"},
+    {"name": "Dwarkesh Patel", "url": "https://www.youtube.com/@DwarkeshPatel"},
+    {"name": "No Priors", "url": "https://www.youtube.com/@NoPriorsPodcast"},
+    {"name": "BG2 Pod", "url": "https://www.youtube.com/@Bg2Pod"},
+    {"name": "Lex Fridman", "url": "https://www.youtube.com/@lexfridman"},
+    {"name": "SemiDoped", "url": "https://www.youtube.com/@SemiDoped"}
+  ]
+}
